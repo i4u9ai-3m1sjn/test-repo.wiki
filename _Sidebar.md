@@ -1,0 +1,30 @@
+[[HOME]]
+<details>
+  <summary>ansible</summary>
+  - [[Ansible動作確認用のdocker環境を構築]]
+</details>
+<details>
+  <summary>docker</summary>
+  - [[【sample】docker‐compose]]
+</details>
+<details>
+  <summary>gcloud</summary>
+  <ul style="list-style: none;">
+    <li>
+      <details>
+        <summary>cloud-pubsub</summary>
+        <ul style="list-style: none;">
+          <li>[[schemeの利用]]</li>
+        </ul>      
+      </details>
+    </li>
+  </ul>
+</details>
+<details>
+  <summary>shell</summary>
+  - [[how to sed]]
+</details>
+<details>
+  <summary>others</summary>
+  - [[how to sed]]
+</details>
