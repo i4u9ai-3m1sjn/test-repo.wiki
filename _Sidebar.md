@@ -12,6 +12,14 @@
   <ul style="list-style: none;">
     <li>
       <details>
+        <summary>cloud-build</summary>
+        <ul style="list-style: none;">
+          <li>[[CloudBuildでコンテナを起動し、コンテナ上でAnsibleを実行する。変更を加えたコンテナをイメージ化する]]</li>
+        </ul>      
+      </details>
+    </li>
+    <li>
+      <details>
         <summary>cloud-pubsub</summary>
         <ul style="list-style: none;">
           <li>[[Cloud Pub Sub Schemaを使ってみる]]</li>
