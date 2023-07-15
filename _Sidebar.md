@@ -14,7 +14,7 @@
       <details>
         <summary>cloud-pubsub</summary>
         <ul style="list-style: none;">
-          <li>[[schemeの利用]]</li>
+          <li>[[Cloud Pub Sub Schemaを使ってみる]]</li>
         </ul>      
       </details>
     </li>
