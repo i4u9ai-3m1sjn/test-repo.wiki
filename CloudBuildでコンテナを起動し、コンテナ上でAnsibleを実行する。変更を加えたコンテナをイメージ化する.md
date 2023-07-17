@@ -29,8 +29,12 @@ RUN dnf update -y \
 ```yml {.line-numbers}
 services:
   test-ansible-on-rockylinux:
-    image: container-to-image-sampledoc
+    build:
+      context: .
+      dockerfile: dockerfile
     tty: true
+    volumes:
+      - ./:/tmp/ansible
 ```
 
 ## Ansibleプレイブック
