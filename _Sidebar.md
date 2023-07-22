@@ -34,8 +34,10 @@
 </details>
 <details>
   <summary>terraform</summary>
-  - [[terraformを使ってみた]]
-  - [[terraformでSourceRepositoriesのリポジトリを作成する]]
+    <ul style="list-style: none;">
+      <li>[[terraformを使ってみた]]</li>
+      <li>[[terraformでSourceRepositoriesのリポジトリを作成する]]</li>
+    </ul>
 </details>
 <details>
   <summary>others</summary>
