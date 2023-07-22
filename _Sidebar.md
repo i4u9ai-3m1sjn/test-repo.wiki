@@ -35,6 +35,7 @@
 <details>
   <summary>terraform</summary>
   - [[terraformを使ってみた]]
+  - [[terraformでSourceRepositoriesのリポジトリを作成する]]
 </details>
 <details>
   <summary>others</summary>
