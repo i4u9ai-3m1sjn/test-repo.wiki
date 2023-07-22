@@ -33,6 +33,10 @@
   - [[how to sed]]
 </details>
 <details>
+  <summary>terraform</summary>
+  - [[terraformを使ってみた]]
+</details>
+<details>
   <summary>others</summary>
   - [[how to sed]]
 </details>
