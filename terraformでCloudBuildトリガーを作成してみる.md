@@ -34,5 +34,12 @@ resource "google_cloudbuild_trigger" "test-trigger" {
 }
 ```
 
+## メモ
+- CloudBuildリポジトリ(第2世代)という概念が増えている（プレビュー機能）  
+詳細がよくわからない。読んだイメージとしては外部リポジトリとの連携時に認証済みの状態でCloudBuild上のリポジトリとして扱う感じ？かなぁ  
+CloudBuildリポジトリの第2世代だとGitLabとの連携も可能とのこと。ただ、第2世代は逆にSourceRepositoriesとの連携はできない。  
+なんとなく共存させるのではないかと思ったりしているところ…
+
 ## 参考リンク
 - [google_cloudbuild_trigger](https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/cloudbuild_trigger.html)
+- [Cloud Build リポジトリ](https://cloud.google.com/build/docs/repositories?hl=ja)
