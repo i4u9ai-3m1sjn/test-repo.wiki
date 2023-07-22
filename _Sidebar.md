@@ -38,6 +38,7 @@
       <li>[[terraformを使ってみた]]</li>
       <li>[[terraformでSourceRepositoriesのリポジトリを作成する]]</li>
       <li>[[terraformでCloudBuildトリガーを作成してみる]]</li>
+      <li>[[terraformでCloudStorageバケットを作成してみる]]</li>
     </ul>
 </details>
 <details>
