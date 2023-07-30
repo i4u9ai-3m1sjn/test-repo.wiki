@@ -39,6 +39,7 @@
       <li>[[terraformでSourceRepositoriesのリポジトリを作成する]]</li>
       <li>[[terraformでCloudBuildトリガーを作成してみる]]</li>
       <li>[[terraformでCloudStorageバケットを作成してみる]]</li>
+      <li>[[terraformでCloudFunctions用CICD構築]]</li>
     </ul>
 </details>
 <details>
