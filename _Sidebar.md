@@ -42,6 +42,12 @@
     </ul>
 </details>
 <details>
+  <summary>wsl</summary>
+    <ul style="list-style: none;">
+      <li>[[wslでdockerが起動しない]]</li>
+    </ul>
+</details>
+<details>
   <summary>others</summary>
   - [[how to sed]]
 </details>
