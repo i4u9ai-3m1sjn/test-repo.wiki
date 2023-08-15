@@ -31,6 +31,7 @@
 <details>
   <summary>shell</summary>
   - [[how to sed]]
+  - [[サブシェルについて調べてみた]]
 </details>
 <details>
   <summary>terraform</summary>
