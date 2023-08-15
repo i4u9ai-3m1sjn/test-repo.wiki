@@ -30,8 +30,10 @@
 </details>
 <details>
   <summary>shell</summary>
-  - [[how to sed]]
-  - [[サブシェルについて調べてみた]]
+  <ul style="list-style: none;">
+    <li>[[how to sed]]</li>
+    <li>[[サブシェルについて調べてみた]]</li>
+  </ul>      
 </details>
 <details>
   <summary>terraform</summary>
