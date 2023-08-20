@@ -33,7 +33,7 @@
   <ul style="list-style: none;">
     <li>[[how to sed]]</li>
     <li>[[サブシェルについて調べてみた]]</li>
-    <li>[[bashでのユニットテストについて調べてみた]]</li>
+    <li>[[bashでのユニットテストを調べてみた]]</li>
   </ul>      
 </details>
 <details>
