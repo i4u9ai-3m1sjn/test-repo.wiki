@@ -3,6 +3,25 @@
 まず、参考リンクのクイックスタートに従ってをnpmパッケージのアップロードを行う。  
 無事アップロードが完了したら、.npmrcを環境変数を利用して作り変えることでアップロード先を切り替えてみる。  
 
+
+## 事前準備
+以下main.tfを作成＆実行し、Artifact Registryのリポジトリを作成
+```
+resource "google_artifact_registry_repository" "quickstart-nodejs-repo" {
+  location = "asia-northeast2"
+  repository_id = "quickstart-nodejs-repo"
+  description = "quickstart-nodejs-repo"
+  format = "NPM"
+}
+
+resource "google_artifact_registry_repository" "quickstart-nodejs-repo-another" {
+  location = "asia-northeast2"
+  repository_id = "quickstart-nodejs-repo-another"
+  description = "quickstart-nodejs-repo-another"
+  format = "NPM"
+}
+```
+
 ## npmパッケージのアップロード
 参考リンクに従って進めるだけ。
 以下を実行することで、作成したレジストリに対して、パッケージがアップロードされる  
