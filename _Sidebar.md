@@ -56,3 +56,5 @@
   <summary>others</summary>
   - [[how to sed]]
 </details>
+
+- [[tips]]
