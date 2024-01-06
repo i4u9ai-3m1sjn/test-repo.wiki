@@ -1,6 +1,7 @@
 # 【tips】docker-compose
 ## Dockerコンテナ側のデータをマウント先に持ってくる
 - コンテナ側の初期データをマウント先に保持したい場合に利用
+    ```yaml
     volumes:
       projects:
         driver_opts:
