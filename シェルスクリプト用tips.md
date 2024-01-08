@@ -56,13 +56,20 @@
 - [シェルスクリプト(bash等)の引数解析が究極的に簡単になりました #Bash - Qiita](https://qiita.com/ko1nksm/items/9ee16927b7f8899c4a9e)
 
 
+## 実行ファイルのディレクトリ取得
+
+**参考URL**
+- [どこからでも実行できるシェルスクリプトの正しい書き方 ～ 冒頭でディレクトリを移動するな！](https://qiita.com/ko1nksm/items/37a55543073b8239a21c)
+- [シェルスクリプトで相対パスと絶対パスを相互に変換する関数 #Bash - Qiita](https://qiita.com/ko1nksm/items/88d5b7ac3b1db8778452)
+- [シェルスクリプトで相対パスを絶対パスに変換する正しい方法 #Bash - Qiita](https://qiita.com/ko1nksm/items/f7e9becee2e651004e14)
+
+
 ## その他
 <details>
   <summary>リンク</summary>
 
   - [POSIX準拠シェルスクリプトだけで1秒未満sleepを実現する](https://qiita.com/ko1nksm/items/725a1ac53fab7991b0ee)
   - [シェルスクリプトのechoで”問題なく”色をつける(bash他対応)](https://qiita.com/ko1nksm/items/095bdb8f0eca6d327233)
-  - [どこからでも実行できるシェルスクリプトの正しい書き方 ～ 冒頭でディレクトリを移動するな！](https://qiita.com/ko1nksm/items/37a55543073b8239a21c)
   - [シェルスクリプト (bash等) で if - then - else の中身をコメントアウトした時のエラーの回避方法](https://qiita.com/ko1nksm/items/684ba8377cd268edca0d)
   - [sedで拡張正規表現 (ERE) を使う時は -r ではなく -E オプション（POSIX Issue 8 準拠）を使いましょう](https://qiita.com/ko1nksm/items/6c0d8e6226a29ea41f07)
   - [POSIX 準拠のシェルスクリプトでは find | xargs よりも find -exec {} + を使うべき！](https://qiita.com/ko1nksm/items/9ff1f212255e8520070c)
@@ -73,8 +80,6 @@
   - [シェルスクリプト用のファイル名・拡張子取得･パス正規化ライブラリ #Bash - Qiita](https://qiita.com/ko1nksm/items/d6b475b5167b7da1317c)
   - [シェルスクリプトで文字列の分割 (split) と結合 (join) をする時のベストプラクティス #Bash - Qiita](https://qiita.com/ko1nksm/items/d39572473ab9b38437b1)
   - [シェルスクリプトでシェル関数・外部コマンドのタイムアウトを行う関数の実装 #Bash - Qiita](https://qiita.com/ko1nksm/items/ccbe39bc12a5ae4ba7b6)
-  - [シェルスクリプトで相対パスと絶対パスを相互に変換する関数 #Bash - Qiita](https://qiita.com/ko1nksm/items/88d5b7ac3b1db8778452)
-  - [シェルスクリプトで相対パスを絶対パスに変換する正しい方法 #Bash - Qiita](https://qiita.com/ko1nksm/items/f7e9becee2e651004e14)
   - [シェルスクリプトで標準出力と標準エラー出力に別々の色をフィルタでつける #Bash - Qiita](https://qiita.com/ko1nksm/items/5fefac367b751932fc1c)
   - [kill コマンドの使い方まとめ #Bash - Qiita](https://qiita.com/ko1nksm/items/842205234c2b86119fac)
   - [たった一行で正しく .env をシェルスクリプトに読み込む方法（と .env の仕様について） #ShellScript - Qiita](https://qiita.com/ko1nksm/items/1c3ae628081e4e9c8ad2)
